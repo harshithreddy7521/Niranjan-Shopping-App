@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Outfit", system-ui, sans-serif;
+  --color-brand-ink: #1a1410;
+  --color-brand-paper: #faf7f2;
+  --color-brand-gold: #b8860b;
+  --color-brand-gold-light: #d4af37;
+  --color-brand-burgundy: #5c2a2a;
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth antialiased;
+  }
+  body {
+    @apply bg-[var(--color-brand-paper)] text-[var(--color-brand-ink)] font-sans;
+  }
+}
